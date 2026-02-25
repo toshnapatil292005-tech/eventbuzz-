@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EventBuzz – College Event Management Platform
 
 EventBuzz is a full-stack web application for browsing, registering, and reviewing college events. Built with **Django**, **SQLite**, and **HTML/CSS/JavaScript**.
@@ -136,3 +137,7 @@ Registration confirmation emails are sent using Django’s **console** backend: 
 ## License
 
 MIT.
+=======
+# eventbuzz-
+college event management system
+>>>>>>> 6d00e7bf3e3e32a26aa527824faf7fca3910edb9
